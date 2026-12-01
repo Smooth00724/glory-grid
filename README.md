@@ -7,9 +7,17 @@ Simulador de carreira no automobilismo para computador e celular. Você pode cri
 - Correr em tempo contínuo com câmera 3D, estratégia de pneus e paradas nos boxes.
 - Acompanhar o grid, negociar contratos e ver a evolução das equipes ao longo das temporadas.
 - Revisitar os resultados de cada GP e a classificação do campeonato no histórico da carreira.
-- Na versão **4.3.0**, escolher entre **16 cheats opcionais** por carreira, como carros iguais, edição de OVR e mudanças no grid.
+- Escolher entre **16 cheats opcionais** por carreira, como carros iguais, edição de OVR e mudanças no grid.
+
+## Versão 4.4.0
+
+A aba **Recordes** combina as estatísticas reais anteriores ao ano de início com os resultados simulados em cada carreira. As listas incluem títulos de pilotos e construtores, vitórias, poles, GPs e pontos.
 
 ## Capturas do jogo
+
+### Recordes da carreira
+
+![Ranking de campeões no início de uma carreira em 2004](imagens/recordes.png)
 
 ### Corrida em tempo real no celular
 
@@ -25,6 +33,6 @@ Simulador de carreira no automobilismo para computador e celular. Você pode cri
 
 ## Disponibilidade
 
-Esta página apresenta o projeto. A demonstração jogável pública ainda está pendente.
+A edição 4.4.0 para Windows 64 bits funciona offline. O download está disponível para contas autorizadas na [release privada do jogo](https://github.com/Smooth00724/glory-grid-desktop/releases/tag/v4.4.0).
 
 Projeto independente de fãs, sem afiliação à Fórmula 1, à FIA ou às equipes. Os resultados das capturas são de partidas simuladas.
